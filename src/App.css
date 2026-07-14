@@ -1,0 +1,112 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #eef4ff, #dbeafe);
+}
+
+.main-card {
+  width: 100%;
+  max-width: 1100px;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.college-info {
+  flex: 1;
+}
+
+.badge {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.college-info h1 {
+  margin: 0 0 10px;
+  color: #1f2a44;
+  font-size: 2rem;
+}
+
+.subtext {
+  color: #5b6474;
+  font-size: 1rem;
+}
+
+.main-image {
+  width: 300px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.detail-card {
+  display: block;
+  background: #f8fbff;
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+  padding: 16px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.detail-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.detail-card h3 {
+  margin: 0 0 8px;
+  color: #1f2a44;
+}
+
+.detail-count {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2563eb;
+  margin: 0 0 8px;
+}
+
+.detail-card p {
+  margin: 4px 0;
+  color: #4b5563;
+}
+
+@media (max-width: 900px) {
+  .top-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .main-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
